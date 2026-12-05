@@ -15,32 +15,32 @@ I bring up ARM64 SoCs on mainline Linux `PREEMPT_RT`, replace proprietary BSP bl
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/tcmichals/AbstractX"><img src="https://raw.githubusercontent.com/tcmichals/AbstractX/main/docs/media/end_to_end_walkthrough.gif" alt="AbstractX Co-Design & SpecTrace Studio Walkthrough" width="100%"></a>
+      <b><a href="https://github.com/tcmichals/AbstractX">AbstractX</a></b> · <a href="https://github.com/tcmichals/AbstractX/blob/main/docs/SPECTRACE_GUIDE.md">SpecTrace Studio</a><br>
+      High-speed hardware-software co-design framework: <b>C++20 coroutines</b>, zero dynamic heap, I/O accelerators own every sensor bus (XuanTie E906/E902, Pico 2, FPGA <code>pio2</code>/Wishbone) with <b>SpecTrace</b> observability & trace tooling. Silicon-measured on Cubie A5E: <b>~6 µs</b> DRDY→DMA, <b>~31 µs</b> edge→coroutine.
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/tcmichals/cubie-a5e"><img src="https://raw.githubusercontent.com/tcmichals/cubie-a5e/main/docs/articles/media/a733_zero_copy_vision_npu_ve_pipeline.png" alt="Allwinner A733 Zero-Copy Vision, ISP 602, NPU & VPU Pipeline" width="100%"></a>
       <b><a href="https://github.com/tcmichals/cubie-a5e">cubie-a5e</a></b><br>
       Mainline Linux 7.1 <code>PREEMPT_RT</code> & Buildroot platform for <b>Radxa Cubie A5E</b> (T527) and unified <b>Cubie A7A / A7Z v2</b> (A733). Dual 4-lane IMX214 → Hardware ISP 602 → zero-copy Cedrus H.264/H.265 & 3.0 TOPS NPU.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/tcmichals/cubie-a5e/blob/main/docs/common/NPU_ACCELERATION_GUIDE.md"><img src="https://raw.githubusercontent.com/tcmichals/cubie-a5e/main/docs/articles/media/etnaviv_teflon_driver_ai_stack.png" alt="Mainline Etnaviv + Mesa Teflon Open-Source NPU Stack" width="100%"></a>
       <b><a href="https://github.com/tcmichals/cubie-a5e/blob/main/docs/common/NPU_ACCELERATION_GUIDE.md">Open-Source Allwinner VIP9000 NPU (etnaviv + Mesa Teflon)</a></b><br>
       100% open-source 3.0 TOPS NPU stack replacing closed <code>galcore</code>/VIPLite blobs on Linux 7.1: <b>203 FPS MobileNetV1</b> (4.92 ms), <b>186 FPS MobileNetV2</b>, PPU compute shaders (0.073 ms), and zero-copy V4L2 <code>dma-buf</code> PRIME.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/tcmichals/RISCV_Linux_T527_A733"><img src="https://raw.githubusercontent.com/tcmichals/cubie-a5e/main/docs/articles/media/a733_e902_system_topology.svg" alt="XuanTie E906 and E902 RemoteProc Topology" width="100%"></a>
       <b><a href="https://github.com/tcmichals/RISCV_Linux_T527_A733">RISCV_Linux_T527_A733</a> · <a href="https://github.com/tcmichals/rpmsg-neo">rpmsg-neo</a></b><br>
       Mainline Linux <code>sunxi_rproc</code> + <code>sun55i-msgbox</code> + VirtIO RPMsg IPC for Allwinner XuanTie E906 (T527) and E902 (A733) real-time RISC-V cores. <b>14.5 µs</b> UIO/SRAM RTT, <b>82.5 µs</b> SRAM RPMsg (25k msgs/s, 0 drops).
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/tcmichals/cubie-a5e/blob/main/README.md"><img src="https://raw.githubusercontent.com/tcmichals/cubie-a5e/main/docs/articles/media/soc_comparison_a5e_vs_a7a.svg" alt="Allwinner T527 vs A733 Platform Comparison" width="100%"></a>
-      <b><a href="https://github.com/tcmichals/linux-cubie">linux-cubie</a> (Mainline 7.1 Kernel Tree)</b><br>
-      Upstreamable Linux 7.1 drivers for Allwinner T527 & A733: <code>sunxi_rproc</code>, <code>sun55i-msgbox</code>, <code>sun60i-isp</code> (ISP 602), 4-lane MIPI CSI-2/D-PHY, Cedrus H.264/H.265 encoder, <code>etnaviv</code> GC9000 PDMODE, and AXP8191/AXP318 DVFS.
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/tcmichals/AbstractX">AbstractX</a> · <a href="https://github.com/tcmichals/abstractx-fpga">abstractx-fpga</a> · <a href="https://github.com/tcmichals/abstractx-pico2-offload">abstractx-pico2-offload</a></b><br>
-      Deterministic real-time I/O offload & switch framework spanning FPGAs (64-byte TLPs over SPI/AXI, Wishbone & AXI-Stream), RP2350 Pico 2 (DShot, ESC passthrough), and Allwinner RISC-V co-processors.
+      <b><a href="https://github.com/tcmichals/linux-cubie">linux-cubie</a> · <a href="https://github.com/tcmichals/abstractx-fpga">abstractx-fpga</a> · <a href="https://github.com/tcmichals/abstractx-pico2-offload">abstractx-pico2-offload</a> · <a href="https://github.com/tcmichals/pio2">pio2</a></b><br>
+      Mainline 7.1 Allwinner drivers (<code>sunxi_rproc</code>, <code>sun60i-isp</code>, 4-lane MIPI CSI-2, Cedrus H.264/H.265, <code>etnaviv</code> GC9000) plus FPGA 64-byte TLP / Wishbone / AXI-Stream / PIO2 and RP2350 Pico 2 I/O offload companions.
     </td>
     <td width="50%" valign="top">
       <b><a href="https://github.com/tcmichals/flight">flight</a> · <a href="https://github.com/tcmichals/python-imgui-esc-configurator">python-imgui-esc-configurator</a> · <a href="https://github.com/tcmichals/cyc1000">cyc1000</a></b><br>
