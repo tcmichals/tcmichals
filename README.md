@@ -4,6 +4,7 @@
 I bring up ARM64 SoCs on mainline Linux `PREEMPT_RT`, replace proprietary BSP blobs with upstreamable open-source drivers (NPU, Hardware ISP, VPU, RISC-V RemoteProc), and build FPGA/MCU real-time offload frameworks for autonomous flight systems.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tcmichals)
+[![Blog](https://img.shields.io/badge/All_Things_Embedded-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://allthingsembedded.blogspot.com/)
 [![Hackster.io](https://img.shields.io/badge/Hackster.io-2E9FE6?style=for-the-badge)](https://github.com/tcmichals/HacksterIO)
 [![Linux Kernel](https://img.shields.io/badge/Mainline_Linux-7.1_PREEMPT__RT-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/tcmichals/linux-cubie)
 [![RISC-V](https://img.shields.io/badge/RISC--V-XuanTie_E906_%2F_E902-283272?style=for-the-badge)](https://github.com/tcmichals/RISCV_Linux_T527_A733)
@@ -62,7 +63,7 @@ I bring up ARM64 SoCs on mainline Linux `PREEMPT_RT`, replace proprietary BSP bl
 
 ---
 
-## 📝 Technical Write-Ups
+## 📝 Technical Write-Ups — [All Things Embedded Blog](https://allthingsembedded.blogspot.com/)
 
 - [Freeing the Allwinner A733 3.0 TOPS NPU on Mainline Linux 7.1 (`etnaviv` + Mesa Teflon)](https://github.com/tcmichals/cubie-a5e/blob/main/docs/articles/hackster_a733_vip9000_npu_etnaviv_teflon.md)
 - [203 FPS MobileNetV1 & the 10 Driver and Software Bugs We Solved](https://github.com/tcmichals/cubie-a5e/blob/main/docs/articles/part7_a733_npu_silicon_debugging_problems_solved.md)
