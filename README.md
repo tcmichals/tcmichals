@@ -43,8 +43,8 @@ I bring up ARM64 SoCs on mainline Linux `PREEMPT_RT`, replace proprietary BSP bl
       Mainline 7.1 Allwinner drivers (<code>sunxi_rproc</code>, <code>sun60i-isp</code>, 4-lane MIPI CSI-2, Cedrus H.264/H.265, <code>etnaviv</code> GC9000) plus FPGA 64-byte TLP / Wishbone / AXI-Stream / PIO2 and RP2350 Pico 2 I/O offload companions.
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/tcmichals/flight">flight</a> · <a href="https://github.com/tcmichals/python-imgui-esc-configurator">python-imgui-esc-configurator</a> · <a href="https://github.com/tcmichals/cyc1000">cyc1000</a></b><br>
-      Autonomous flight controller stack (INAV on AbstractX, FPGA IP & PIO), cross-platform Python/ImGui ESC configurator, and open-source Intel Cyclone 10 FPGA projects.
+      <b><a href="https://github.com/tcmichals/flight">flight</a> · <a href="https://github.com/tcmichals/inav">INAV on AbstractX</a> · <a href="https://github.com/tcmichals/python-imgui-esc-configurator">python-imgui-esc-configurator</a> · <a href="https://github.com/tcmichals/cyc1000">cyc1000</a></b><br>
+      Next-gen <b>INAV</b> autonomous flight controller built on <b>AbstractX</b> (<code>repo</code> manifest uniting INAV, AbstractX, FPGA IP, PIO2, and mainline Linux with CMake SITL &amp; SpecTrace), plus Python/ImGui ESC configurator and Cyclone 10 FPGA projects.
     </td>
   </tr>
 </table>
